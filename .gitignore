@@ -3,6 +3,9 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Benchmark results / artifacts
+results/
+
 # C extensions
 *.so
 
